@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @raazkhnl
 - 👀 Curious learner(●'◡'●)
 - 📫 Reach me @ raazkhnl@gmail.com
+- Computer Engineer | Government of Nepal | Full Stack Developer.
 
 ## **************** Did you Know? *******************
 - Q. 🤔Why was the math book sad? 
